@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0231-power-of-two) |
+| [0507-perfect-number](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
