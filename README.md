@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0567-permutation-in-string) |
 ## String
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0455-assign-cookies](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0455-assign-cookies) |
 | [0724-find-pivot-index](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0724-find-pivot-index) |
 | [0746-min-cost-climbing-stairs](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0088-merge-sorted-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0455-assign-cookies](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0455-assign-cookies) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -141,4 +144,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0002-add-two-numbers) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/aayush21sharma2004-cell/Codes_leetcode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
